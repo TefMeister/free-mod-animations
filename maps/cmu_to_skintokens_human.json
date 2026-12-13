@@ -1,0 +1,26 @@
+{
+  "note": "CMU .bvh (Hahne conversion) onto a SkinTokens human rig of 46 bones as made 2026-12-13 (Vulture Outlaw). Left = the character's own left (+X when it faces -Y). Check the bone list with inspect_rig.py: another model may number its bones differently.",
+  "root": "bone_0",
+  "legs": ["bone_38", "bone_42"],
+  "src_root": "Hips",
+  "src_legs": ["LeftUpLeg", "RightUpLeg"],
+  "src_up": "Spine1",
+  "bones": {
+    "bone_1": ["bone_2", "LowerBack", "Spine"],
+    "bone_2": ["bone_3", "Spine", "Spine1"],
+    "bone_3": ["bone_4", "Spine1", "Neck"],
+    "bone_4": ["bone_5", "Neck", "Head"],
+    "bone_6": ["bone_7", "LeftShoulder", "LeftArm"],
+    "bone_7": ["bone_8", "LeftArm", "LeftForeArm"],
+    "bone_8": ["bone_9", "LeftForeArm", "LeftHand"],
+    "bone_22": ["bone_23", "RightShoulder", "RightArm"],
+    "bone_23": ["bone_24", "RightArm", "RightForeArm"],
+    "bone_24": ["bone_25", "RightForeArm", "RightHand"],
+    "bone_38": ["bone_39", "LeftUpLeg", "LeftLeg"],
+    "bone_39": ["bone_40", "LeftLeg", "LeftFoot"],
+    "bone_40": ["bone_41", "LeftFoot", "LeftToeBase"],
+    "bone_42": ["bone_43", "RightUpLeg", "RightLeg"],
+    "bone_43": ["bone_44", "RightLeg", "RightFoot"],
+    "bone_44": ["bone_45", "RightFoot", "RightToeBase"]
+  }
+}
