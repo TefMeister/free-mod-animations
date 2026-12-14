@@ -6,6 +6,12 @@ tools: no paid services, no accounts.
 Made by Tefa with Claude (Anthropic) while modding old games into VR, starting with the
 [Ashes 2063](https://www.moddb.com/mods/ashes-2063) 3D enemies. Free animal moves are hard to find, so these are shared.
 
+## Download
+
+Everything in one zip, always the newest: [free-mod-animations-main.zip](https://github.com/TefMeister/free-mod-animations/archive/refs/heads/main.zip).
+Unzip it anywhere; each animation's folder has its own README. With the [Lanes](https://github.com/TefMeister/lanes-plugin)
+plugin for Claude Code, Claude can fetch it for you too.
+
 ## Animations
 
 | Animation | What it is | Files |
